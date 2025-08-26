@@ -3,3 +3,9 @@ build/
 
 # no editor files
 .vscode/
+
+cuda/cub
+libtorch
+log
+libtorch*
+data/

@@ -1,10 +1,14 @@
-cmake_minimum_required(VERSION 3.0 FATAL_ERROR)
+cmake_minimum_required(VERSION 3.5 FATAL_ERROR)
 add_definitions(-w)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 set(CMAKE_CUDA_COMPILER /usr/local/cuda/bin/nvcc)
 # please change this to the path where you put libtorch
 # TODO: torch path should not hard coded in cmake file
-list(APPEND CMAKE_PREFIX_PATH "./GPU_libtorch/libtorch-1-9/libtorch/")
+#list(APPEND CMAKE_PREFIX_PATH "./GPU_libtorch/libtorch-1-9/libtorch/")
+list(APPEND CMAKE_PREFIX_PATH "./libtorch/")
 
 project(GNNmini)
 set(ENV{LANG} "C")
@@ -14,6 +18,8 @@ message(STATUS "NeutronStar buid with CUDA ${CUDA_ENABLE}")
 find_package(PythonInterp REQUIRED)
 find_package(MPI REQUIRED)
 find_package(Torch REQUIRED)
+
+find_library(CUDART_LIBRARY libcudart PATHS /usr/local/cuda/lib64 NO_DEFAULT_PATH)
 
 if (CUDA_ENABLE)
         if (NOT DEFINED TORCH_CUDA_LIBRARIES) 
