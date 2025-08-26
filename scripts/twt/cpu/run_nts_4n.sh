@@ -1,0 +1,2 @@
+#!/bin/bash
+mpiexec -hostfile /home/lzl/nfs.d/code/NeutronStarLite/scripts/hostfiles/hostfile4n -np 4 /home/lzl/nfs.d/code/NeutronStarLite/build/nts gcn_twt.cfg | tee /home/lzl/nfs.d/code/NeutronStarLite/log/twt/cpu/gcn_twt_4n.log

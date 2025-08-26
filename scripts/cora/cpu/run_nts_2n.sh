@@ -1,0 +1,2 @@
+#!/bin/bash
+mpiexec -hostfile /home/lzl/nfs.d/code/NeutronStarLite/scripts/hostfiles/hostfile2n -np 2 /home/lzl/nfs.d/code/NeutronStarLite/build/nts gcn_cora.cfg | tee /home/lzl/nfs.d/code/NeutronStarLite/log/cora/cpu/gcn_cora_2n.log

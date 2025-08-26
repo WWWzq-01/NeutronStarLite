@@ -1,0 +1,2 @@
+#!/bin/bash
+mpiexec -hostfile /home/lzl/nfs.d/code/NeutronStarLite/scripts/hostfiles/hostfile8n -np 8 /home/lzl/nfs.d/code/NeutronStarLite/build/nts gcn_com.cfg | tee /home/lzl/nfs.d/code/NeutronStarLite/log/com/cpu/gcn_com_8n.log

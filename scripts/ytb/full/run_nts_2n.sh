@@ -1,0 +1,2 @@
+#!/bin/bash
+mpiexec -hostfile /home/lzl/nfs.d/code/NeutronStarLite/scripts/hostfiles/hostfile2n -np 2 /home/lzl/nfs.d/code/NeutronStarLite/build/nts gcn_ytb.cfg | tee /home/lzl/nfs.d/code/NeutronStarLite/log/ytb/full/gcn_ytb_2n.log

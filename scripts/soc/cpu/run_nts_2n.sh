@@ -1,0 +1,2 @@
+#!/bin/bash
+mpiexec -hostfile /home/lzl/nfs.d/code/NeutronStarLite/scripts/hostfiles/hostfile2n -np 2 /home/lzl/nfs.d/code/NeutronStarLite/build/nts gcn_soc.cfg | tee /home/lzl/nfs.d/code/NeutronStarLite/log/soc/cpu/gcn_soc_2n.log
